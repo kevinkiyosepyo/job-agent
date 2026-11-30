@@ -1749,3 +1749,12 @@ The approved résumé was attached through the existing native Chrome applicatio
 - Flow: Completed the authenticated Workday application using the verified applicant profile and approved resume. Corrected resume-parser errors, checked the saved Review including all expanded skills, and issued one native Submit.
 - Employer confirmation: The employer displayed an Application Submitted modal. The authenticated Candidate Home row for JR2030178 showed Application Received, dated November 27, 2026.
 - Verification: The private receipt, single canonical attempt, and application ledger were reconciled. Raw applicant details and screenshots remain private.
+
+## November 29, 2026 — TTM Technologies — R17948
+
+- Role: Software Engineering Internship (Farmingdale, NY)
+- Official posting: https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Farmingdale-NY/Software-Engineering-Internship_R17948
+- Route: one authorized Discord-feed claim, using the existing local Chrome session and native agent-guided Workday controls.
+- Flow: Verified the employer account and exact requisition, attached the approved resume, completed the application questions and required sections, and reviewed the rendered form before one Submit. Corrected a compensation-field validation error during preparation.
+- Employer confirmation: “THANK YOU! Your application was successfully submitted.” The authenticated Candidate Home showed the exact requisition as In Process, submitted November 29, 2026.
+- Verification: The initial Submit readback was inconclusive. Fresh inspection of the original tab established the receipt and matching Candidate Home row without replaying Submit. The original canonical attempt and private applied ledger were confirmed, and the application notification was delivered and read back. Applicant data and raw receipt artifacts remain private.
