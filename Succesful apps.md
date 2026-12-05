@@ -1758,3 +1758,11 @@ The approved résumé was attached through the existing native Chrome applicatio
 - Flow: Verified the employer account and exact requisition, attached the approved resume, completed the application questions and required sections, and reviewed the rendered form before one Submit. Corrected a compensation-field validation error during preparation.
 - Employer confirmation: “THANK YOU! Your application was successfully submitted.” The authenticated Candidate Home showed the exact requisition as In Process, submitted November 29, 2026.
 - Verification: The initial Submit readback was inconclusive. Fresh inspection of the original tab established the receipt and matching Candidate Home row without replaying Submit. The original canonical attempt and private applied ledger were confirmed, and the application notification was delivered and read back. Applicant data and raw receipt artifacts remain private.
+
+## December 5, 2026 — Proofpoint — AI GTM Engineer Intern - Marketing Intelligence — R15080
+
+- Official posting: https://proofpoint.wd5.myworkdayjobs.com/ProofpointCareers/job/Sunnyvale-CA/AI-GTM-Engineer-Intern---Marketing-Intelligence_R15080
+- Route: agent-operated isolated local headless Chromium via Playwright, for one explicitly requested application. This was not a scheduled unattended run.
+- Flow: Used the Workday guest resume-autofill route, corrected misparsed work experience and education dates, selected the actual offered form options, attached the approved resume, and verified the full rendered Review. Issued one Submit.
+- Employer confirmation: The same browser target displayed “Congratulations!” and “Thank you for applying, we will be in touch with you soon!” The application form was gone and the employer returned a new application identifier. The subsequent account-creation prompt was not needed to establish the confirmed guest application.
+- Verification: The private employer receipt, original canonical attempt, and applied ledger were reconciled without replaying Submit. The initial confirmation matcher missed this guest receipt variant; fresh readback resolved it. Applicant details, application identifiers, and raw screenshots remain private.
