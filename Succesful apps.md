@@ -1775,3 +1775,11 @@ The approved résumé was attached through the existing native Chrome applicatio
 - Flow: Completed ordinary employer account creation through the actual visible Workday control; attached the approved resume; repaired misparsed work history, selected accurate education and screening choices, verified full rendered Review, waited for a separate active task to finish, and dispatched one Submit with the canonical intent recorded beforehand.
 - Employer confirmation: “Application Submitted” and “Your application has successfully been submitted.” Candidate Home displayed the exact role, requisition R3434, and date submitted December 6, 2026.
 - Verification: Reconciled the original canonical attempt and private receipt/applied ledger without replaying Submit. A local receipt-accounting import error was repaired without another employer action. Raw screenshots, identifiers, and applicant details remain private.
+
+## December 7, 2026 — TMEIC Corporation Americas — Intern - Applications, AI and Machine Learning (Spring 2027) — ET26075
+
+- Official posting: https://apply.workable.com/tmeic-corporation-americas/j/6FDBF2FD32/
+- Route: agent-operated existing local Chrome using native input, within a serial finite application batch; no cloud browser or recurring schedule.
+- Flow: Verified the current official Spring posting rather than the source feed's Summer label. Attached the approved resume, reviewed autofill, corrected education to distinguish an in-progress degree from the highest completed degree, completed the ordinary screening questions and disclosure, and read back the full rendered form before one Submit.
+- Employer confirmation: “Your application has been submitted successfully.” The same exact employer posting displayed its success page and the application form was gone. The optional post-submission EEO survey was separate from acceptance.
+- Verification: Reconciled the original canonical attempt, private employer receipt and applied ledger without replaying Submit. Native accessibility omitted the confirmation heading; its exact wording was read from the actual screenshot. Applicant details and raw screenshots remain private.
