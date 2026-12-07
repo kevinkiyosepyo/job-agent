@@ -1766,3 +1766,12 @@ The approved résumé was attached through the existing native Chrome applicatio
 - Flow: Used the Workday guest resume-autofill route, corrected misparsed work experience and education dates, selected the actual offered form options, attached the approved resume, and verified the full rendered Review. Issued one Submit.
 - Employer confirmation: The same browser target displayed “Congratulations!” and “Thank you for applying, we will be in touch with you soon!” The application form was gone and the employer returned a new application identifier. The subsequent account-creation prompt was not needed to establish the confirmed guest application.
 - Verification: The private employer receipt, original canonical attempt, and applied ledger were reconciled without replaying Submit. The initial confirmation matcher missed this guest receipt variant; fresh readback resolved it. Applicant details, application identifiers, and raw screenshots remain private.
+
+## December 6, 2026 — Boston Dynamics — Technical Program Manager Intern — R3434
+
+- Official posting: https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Technical-Program-Manager-Intern_R3434
+- Source: Zero2sudo's public Direct Consideration issue 044 (December 4, 2026). The Instagram live story remained login-gated; the newsletter was a separate current public source, not a captured story.
+- Route: Agent-operated, isolated local headless Chromium via Playwright for the bounded application batch. The existing native Chrome session was preserved when its application page remained blank and another automation tool was attached. No recurring schedule was changed.
+- Flow: Completed ordinary employer account creation through the actual visible Workday control; attached the approved resume; repaired misparsed work history, selected accurate education and screening choices, verified full rendered Review, waited for a separate active task to finish, and dispatched one Submit with the canonical intent recorded beforehand.
+- Employer confirmation: “Application Submitted” and “Your application has successfully been submitted.” Candidate Home displayed the exact role, requisition R3434, and date submitted December 6, 2026.
+- Verification: Reconciled the original canonical attempt and private receipt/applied ledger without replaying Submit. A local receipt-accounting import error was repaired without another employer action. Raw screenshots, identifiers, and applicant details remain private.
