@@ -1783,3 +1783,11 @@ The approved résumé was attached through the existing native Chrome applicatio
 - Flow: Verified the current official Spring posting rather than the source feed's Summer label. Attached the approved resume, reviewed autofill, corrected education to distinguish an in-progress degree from the highest completed degree, completed the ordinary screening questions and disclosure, and read back the full rendered form before one Submit.
 - Employer confirmation: “Your application has been submitted successfully.” The same exact employer posting displayed its success page and the application form was gone. The optional post-submission EEO survey was separate from acceptance.
 - Verification: Reconciled the original canonical attempt, private employer receipt and applied ledger without replaying Submit. Native accessibility omitted the confirmation heading; its exact wording was read from the actual screenshot. Applicant details and raw screenshots remain private.
+
+## December 11, 2026 — Planet Labs — Software Engineer Intern - Enterprise AI — 8448489
+
+- Official posting: https://job-boards.greenhouse.io/planetlabs/jobs/8448489
+- Route: Agent-operated existing local Chrome via native input, for one exact claimed new feed posting. No cloud browser or scheduler change.
+- Flow: Verified the current official role and exact application history, attached the approved resume, selected the actual screening and disclosure options, and reviewed the entire rendered form. Native accessibility omitted some later controls; their actual visible controls were operated through scoped native input and read back. Recorded the canonical intent before one application Submit.
+- Employer confirmation: “Thank you for applying.” “Your application has been received. If there is a fit, someone will reach out to you.” The exact posting's confirmation page replaced the application form.
+- Verification: Confirmed the original canonical attempt and appended the private applied ledger with the actual receipt. The existing notification bridge could not qualify native guest evidence under its stricter receipt schema; no repeat submission or invented receipt proof was used. Raw evidence and applicant details remain private.
