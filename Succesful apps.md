@@ -1881,3 +1881,11 @@ The approved résumé was attached through the existing native Chrome applicatio
 - **Completed flow:** Verified the official requisition and prior no-Submit evidence, signed in through protected credential entry, attached the approved resume, corrected resume-parser mistakes, selected real form options and reviewed every rendered section before a single canonical-journaled Submit.
 - **Recovery:** The initial cloud account-entry probe rejected inherited tracking parameters. The original requested URL remained preserved; normal navigation through the independently verified official posting and Apply controls reached the supported exact-job sign-in route without changing security checks.
 - **Employer receipt:** **“Application Submitted”** and **“Your application has successfully been submitted.”** The completed page reported no additional tasks. Receipt text and screenshot were retained privately, and the canonical submission record was confirmed.
+
+## December 15, 2026 — Aptima — Software Engineer Intern (Summer 2027) — 4689662
+
+- Official posting: https://recruiting.paylocity.com/Recruiting/Jobs/Details/4689662
+- Route: Existing local Chrome with serialized native input in the finite newest-first batch. No cloud browser or recurring schedule was used.
+- Flow: Completed the five-step Paylocity guest application with the approved resume and a complete rendered-form readback. Optional extra identity questions were left unanswered.
+- Employer confirmation: The exact-job page changed to “Application Successful,” displayed “Software Engineer Intern (Summer 2027),” and stated “Your application has been received!” followed by “Thank you for applying. If we feel your experience and qualifications are a fit for the position, we will contact you shortly.”
+- Verification: Persisted the canonical exact-job intent and dispatch uncertainty before one native Submit. Retained the same-target employer receipt and screenshot, confirmed the original canonical attempt, and appended the private application ledger. Applicant details, answers, and raw evidence remain private.
