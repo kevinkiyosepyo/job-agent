@@ -1889,3 +1889,11 @@ The approved résumé was attached through the existing native Chrome applicatio
 - Flow: Completed the five-step Paylocity guest application with the approved resume and a complete rendered-form readback. Optional extra identity questions were left unanswered.
 - Employer confirmation: The exact-job page changed to “Application Successful,” displayed “Software Engineer Intern (Summer 2027),” and stated “Your application has been received!” followed by “Thank you for applying. If we feel your experience and qualifications are a fit for the position, we will contact you shortly.”
 - Verification: Persisted the canonical exact-job intent and dispatch uncertainty before one native Submit. Retained the same-target employer receipt and screenshot, confirmed the original canonical attempt, and appended the private application ledger. Applicant details, answers, and raw evidence remain private.
+
+## December 15, 2026 — Global Partners — Data Science Intern — R0032284
+
+- Official posting: https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/Data-Science-Intern_R0032284
+- Route: Existing local Chrome with serialized native input in the finite newest-first batch. No cloud browser or recurring schedule was used.
+- Flow: Completed the seven-step Workday application with the approved resume and a complete saved Review readback against current applicant sources.
+- Employer confirmation: The original application displayed “Application Submitted” and “Your application has successfully been submitted.” The authenticated My Applications table then listed Data Science Intern with the exact R0032284 posting link.
+- Verification: Persisted the canonical exact-job intent and dispatch uncertainty before one native Submit. Reconciled a temporary post-click observation failure through read-only employer receipt checks, without repeating Submit. Confirmed the original attempt and recorded the private application ledger. Applicant details, answers, and raw evidence remain private.
