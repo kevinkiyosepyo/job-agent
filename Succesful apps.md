@@ -1864,3 +1864,11 @@ The approved résumé was attached through the existing native Chrome applicatio
 - Flow: Verified the exact employer and job, attached the approved resume, corrected resume-parser employment dates and graduation status, and completed the five-step Paylocity guest application. Read back the complete rendered review, supported screening answers, selected disclosures, required work authorization and ordinary accuracy acknowledgement before one Submit. Optional extra identity questions were left blank.
 - Employer confirmation: The exact-job success page displayed “AI Engineering Intern” and stated “Your application has been received!”
 - Verification: Persisted the canonical exact-job intent and dispatch uncertainty before the single native Submit, saved the employer receipt and screenshot, confirmed the original canonical attempt, and appended the private application ledger. Applicant details, answers, and raw evidence remain private.
+
+## December 15, 2026 — Propio Language Services — Software Engineering Intern — 4527240
+
+- Official posting: https://recruiting.paylocity.com/Recruiting/Jobs/Details/4527240
+- Route: Agent-operated existing local Chrome through serialized native input in the finite application batch. No cloud browser or recurring schedule was used.
+- Flow: Verified the exact employer and job, attached the approved resume, corrected resume-parser employment dates and ongoing education status, and completed the five-step Paylocity guest application. Read back the complete rendered review, supported screening answers, selected disclosures, required work authorization and ordinary accuracy acknowledgement before one Submit. Optional extra identity questions were left blank.
+- Employer confirmation: The exact-job success page displayed “Software Engineering Intern” and stated “Your application has been received!”
+- Verification: Persisted the canonical exact-job intent and dispatch uncertainty before the single native Submit, saved the employer receipt and screenshot, confirmed the original canonical attempt, and appended the private application ledger. Applicant details, answers, and raw evidence remain private.
