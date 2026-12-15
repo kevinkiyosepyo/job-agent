@@ -1872,3 +1872,12 @@ The approved résumé was attached through the existing native Chrome applicatio
 - Flow: Verified the exact employer and job, attached the approved resume, corrected resume-parser employment dates and ongoing education status, and completed the five-step Paylocity guest application. Read back the complete rendered review, supported screening answers, selected disclosures, required work authorization and ordinary accuracy acknowledgement before one Submit. Optional extra identity questions were left blank.
 - Employer confirmation: The exact-job success page displayed “Software Engineering Intern” and stated “Your application has been received!”
 - Verification: Persisted the canonical exact-job intent and dispatch uncertainty before the single native Submit, saved the employer receipt and screenshot, confirmed the original canonical attempt, and appended the private application ledger. Applicant details, answers, and raw evidence remain private.
+
+## Salesforce — Summer 2027 Intern - AI Builder (JR372300)
+
+- **Submitted:** December 15, 2026 (UTC).
+- **Posting:** [Summer 2027 Intern - AI Builder](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372300).
+- **Execution:** Agent-operated Vercel Sandbox with remote headless Chromium and Playwright. An earlier local attempt stopped before sign-in; the cloud application used an isolated session and did not operate the local browser.
+- **Completed flow:** Verified the official requisition and prior no-Submit evidence, signed in through protected credential entry, attached the approved resume, corrected resume-parser mistakes, selected real form options and reviewed every rendered section before a single canonical-journaled Submit.
+- **Recovery:** The initial cloud account-entry probe rejected inherited tracking parameters. The original requested URL remained preserved; normal navigation through the independently verified official posting and Apply controls reached the supported exact-job sign-in route without changing security checks.
+- **Employer receipt:** **“Application Submitted”** and **“Your application has successfully been submitted.”** The completed page reported no additional tasks. Receipt text and screenshot were retained privately, and the canonical submission record was confirmed.
