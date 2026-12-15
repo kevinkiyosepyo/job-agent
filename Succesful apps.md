@@ -1808,3 +1808,11 @@ The approved résumé was attached through the existing native Chrome applicatio
 - **Trips and recovery:** Resume parsing had treated a project as employment, added an unrelated database skill, and selected an overly broad school entry. The agent removed those parser artifacts, selected the correct school and offered degree/discipline values, corrected the education dates, and expanded the complete Review skills list before submission. No applicant qualification was invented to cover the posting's degree-preference gap.
 - **Employer proof:** Workday displayed **“Application Submitted”** and **“Thank you for your application.”** The exact requisition then appeared in Candidate Home with **“Application Received.”**
 - **Result:** Employer receipt verified. This confirms application delivery only, not an interview or offer.
+
+## December 15, 2026 — Snap Inc. — Software Engineer Intern, Summer 2027 — H127SWEI
+
+- Official posting: https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Software-Engineer-Intern--Summer-2027_H127SWEI
+- Route: Agent-operated existing local Chrome through serialized native input for a finite, newest-first application batch. No cloud browser or recurring schedule was used.
+- Flow: Verified the current official posting, completed ordinary employer account creation through protected credential entry, and attached the approved resume. Corrected misparsed work history and the expected graduation year, selected actual education options, completed the screening and disclosure fields, and read back the entire rendered Review before one Submit.
+- Employer confirmation: “Application Submitted” and “Thanks for applying to Snap Inc! Your application has been received.” The same-account Candidate Home then showed the exact role with “Application Received.”
+- Verification: Preserved the canonical exact-job intent before dispatch and immediately reconciled the employer receipt, canonical confirmation, and private applied ledger. Native accessibility omitted some late controls; fresh scoped screenshots, native input, and committed-value readbacks were used without changing browser route. An optional work-description edit did not persist, while the role, employer, dates, and attached resume remained accurate. Applicant details and raw evidence remain private.
