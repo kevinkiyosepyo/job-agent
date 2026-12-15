@@ -1856,3 +1856,11 @@ The approved résumé was attached through the existing native Chrome applicatio
 - Flow: Verified the official posting, attached the approved resume, completed the five-step Paylocity guest application, and read back the entire rendered review. Clearance eligibility and travel willingness were grounded in current confirmed facts; no existing clearance or completed degree was claimed. Selected supported required disclosures and left optional extra identity questions unanswered.
 - Employer confirmation: The exact-job page changed to “Application Successful,” displayed “AI Engineer Intern (Summer 2027),” and stated “Your application has been received!” followed by “Thank you for applying. If we feel your experience and qualifications are a fit for the position, we will contact you shortly.”
 - Verification: Persisted the canonical exact-job intent and dispatch uncertainty before one native Submit. Immediately retained the employer receipt and screenshot, confirmed the original canonical attempt, and appended the private application ledger. Applicant details, answers, and raw evidence remain private.
+
+## December 15, 2026 — Propio Language Services — AI Engineering Intern — 4587542
+
+- Official posting: https://recruiting.paylocity.com/Recruiting/Jobs/Details/4587542
+- Route: Agent-operated existing local Chrome through serialized native input in the finite application batch. No cloud browser or recurring schedule was used.
+- Flow: Verified the exact employer and job, attached the approved resume, corrected resume-parser employment dates and graduation status, and completed the five-step Paylocity guest application. Read back the complete rendered review, supported screening answers, selected disclosures, required work authorization and ordinary accuracy acknowledgement before one Submit. Optional extra identity questions were left blank.
+- Employer confirmation: The exact-job success page displayed “AI Engineering Intern” and stated “Your application has been received!”
+- Verification: Persisted the canonical exact-job intent and dispatch uncertainty before the single native Submit, saved the employer receipt and screenshot, confirmed the original canonical attempt, and appended the private application ledger. Applicant details, answers, and raw evidence remain private.
