@@ -1897,3 +1897,13 @@ The approved résumé was attached through the existing native Chrome applicatio
 - Flow: Completed the seven-step Workday application with the approved resume and a complete saved Review readback against current applicant sources.
 - Employer confirmation: The original application displayed “Application Submitted” and “Your application has successfully been submitted.” The authenticated My Applications table then listed Data Science Intern with the exact R0032284 posting link.
 - Verification: Persisted the canonical exact-job intent and dispatch uncertainty before one native Submit. Reconciled a temporary post-click observation failure through read-only employer receipt checks, without repeating Submit. Confirmed the original attempt and recorded the private application ledger. Applicant details, answers, and raw evidence remain private.
+
+## Tahoe Therapeutics — Machine Learning Research Intern (Summer 2027) — 8c201ed5-7ee1-4fdf-aa6b-fa8efb43c336
+
+- Posting: https://jobs.lever.co/tahoebio-ai/8c201ed5-7ee1-4fdf-aa6b-fa8efb43c336/apply
+- Execution: Agent-operated existing native Chrome profile, with one serialized executor and no alternate browser route.
+- Completed flow: Read the complete official posting, checked exact-job history, uploaded the current approved resume through the owned native file picker, corrected parsed contact information and current location against approved sources, selected the actual offered location, and completed the approved public-profile links. Read back every form field, required input, attachment, and disclosure before submission.
+- Recovery: Triggered the location autocomplete through ordinary trusted native input rather than treating an untriggered lookup as a missing applicant fact. Added the exact observed uppercase Submit label to the task-local compatibility whitelist after a focused failing regression; the task regression suite then passed. Submission, ownership, history, and security checks remained intact.
+- Submission: Exactly one original Submit. The same employer/job target changed to its `/thanks` page, displayed “Application submitted!”, and removed the application form. The private receipt and canonical confirmation were recorded before publishing this entry.
+- Confirmation: https://jobs.lever.co/tahoebio-ai/8c201ed5-7ee1-4fdf-aa6b-fa8efb43c336/thanks
+- Limits: This documents the observed native-browser application, not an interview outcome or certification of recurring scheduled-controller support. No account setup or active security challenge was required for this submission.
