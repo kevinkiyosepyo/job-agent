@@ -1907,3 +1907,12 @@ The approved résumé was attached through the existing native Chrome applicatio
 - Submission: Exactly one original Submit. The same employer/job target changed to its `/thanks` page, displayed “Application submitted!”, and removed the application form. The private receipt and canonical confirmation were recorded before publishing this entry.
 - Confirmation: https://jobs.lever.co/tahoebio-ai/8c201ed5-7ee1-4fdf-aa6b-fa8efb43c336/thanks
 - Limits: This documents the observed native-browser application, not an interview outcome or certification of recurring scheduled-controller support. No account setup or active security challenge was required for this submission.
+
+## Pinterest — Product Manager Intern 2027 (USA) — 8443069
+
+- Posting: https://www.pinterestcareers.com/jobs/?gh_jid=8443069
+- Execution: Agent-operated existing native Chrome profile, with one serialized executor and no alternate browser route.
+- Completed flow: Read the official posting and exact-job history, attached the current approved resume through the owned native file picker, verified contact and current-location selections, and completed the actual education, work-authorization, availability, office and product-interest questions against current approved facts and future preferences. Independently read back the whole rendered form and attachment before submission.
+- Recovery: Added narrowly scoped, tested native observation support for this exact employer's embedded Greenhouse form. Kept dormant security branding read-only and corrected sticky-header/footer visibility and nested-frame scrolling through supported native controls. No credential, identity, CAPTCHA or submission checks were waived.
+- Submission: Exactly one original Submit. The same job's embedded employer page changed to its application confirmation and displayed “Good news: your application is in! Thank you for your interest in a career at Pinterest.” The private receipt and canonical confirmation were recorded before publication; a supplemental native screenshot shows the employer receipt.
+- Limits: This records the observed native-browser application, not an interview result or certification of recurring scheduled-controller support. Optional marketing/talent-community enrollment was not used, and no active security challenge was completed.
